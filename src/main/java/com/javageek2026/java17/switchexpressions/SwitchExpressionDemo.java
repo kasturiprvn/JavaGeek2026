@@ -18,13 +18,13 @@ public class SwitchExpressionDemo {
     }
 
     public static String getObjectType(Object object) {
-        String  objectType = switch(object) {
+        return switch(object) {
             case String s when s.length() > 10 -> "The sting is largger than 10 character: " + s; // pattern matching with guard condition
             case String s -> "The string is short :"+ s; // pattern matching without guard condition. s is patter
             case Integer i when i > 100 -> "The number is > 100: " + i;
             default -> " Unknow object type";
         };
-        return objectType;
+
     }
 
     public static void main(String...s) {
